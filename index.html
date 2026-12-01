@@ -31,6 +31,35 @@
     <li>Links (a)</li>
     <li>Images (img)</li>
   </ul>
+  <form action="https://api.web3forms.com/submit" method="POST">
+
+    <input type="hidden" name="access_key"
+           value="8523de50-73fe-4631-adbd-013a79924aaa">
+
+    <input type="hidden" name="subject"
+           value="New anonymous question!">
+
+    <!-- Spam protection -->
+    <input type="checkbox" name="botcheck"
+           style="display:none">
+
+    <textarea
+      name="message"
+      rows="5"
+      cols="40"
+      placeholder="ask me anything"
+      maxlength="2000"
+      required></textarea>
+
+    <br><br>
+
+    <button type="submit">send</button>
+
+  </form>
+
+  <p>
+    <small>submissions are anonymous. answering is not guaranteed.</small>
+  </p>
 </body>
 </html>
 <!-- I am going to be honest, I don't know what happens after this.-->
